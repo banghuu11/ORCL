@@ -1,0 +1,14 @@
+{
+  "name": "petcare-desktop",
+  "version": "1.0.0",
+  "description": "PetCare Desktop App (Electron + FastAPI + Oracle Database 23ai)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "start:local": "if [ -x ./node_modules/.bin/electron ]; then ./node_modules/.bin/electron .; else /Users/Itbee/App/node_modules/.bin/electron .; fi",
+    "check": "node --check main.js && node --check preload.js"
+  },
+  "devDependencies": {
+    "electron": "^39.2.0"
+  }
+}

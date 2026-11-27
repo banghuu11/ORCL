@@ -1,0 +1,16 @@
+services:
+  oracle-db:
+    image: gvenzl/oracle-free:latest
+    container_name: oracle-db
+    ports:
+      - "1521:1521"
+    environment:
+      - ORACLE_PASSWORD=Oracle123
+      - APP_USER=petcare
+      - APP_USER_PASSWORD=PetCare123
+    volumes:
+      - ./database:/opt/petcare_db
+      - oracle_data:/opt/oracle/oradata
+
+volumes:
+  oracle_data:
